@@ -28,7 +28,7 @@ JobPilot also helps candidates get each application right. They can check their 
 - **Cache:** Redis (Render Key Value)
 - **AI and search:** Google Gemini, Tavily search API
 - **Testing and CI:** pytest, GitHub Actions
-- **Deployment:** Vercel (frontend), Render (backend and database)
+- **Deployment:** Vercel (frontend), Render (backend), Neon (PostgreSQL)
 
 ## Folder structure
 ```
@@ -47,5 +47,5 @@ jobpilot/
 │       ├── components/       UI components
 │       └── lib/              API client, auth, types
 ├── .github/workflows/        CI pipeline
-└── render.yaml               Render deployment config (API, PostgreSQL, Redis)
+└── render.yaml               Render deployment config (API, Redis)
 ```
